@@ -50,19 +50,19 @@
 
 ### 👷 Check out what I'm currently working on
 
+- [arrifat346afs/AppVault](https://github.com/arrifat346afs/AppVault) - 
 - [arrifat346afs/HyprFlow-](https://github.com/arrifat346afs/HyprFlow-) - 
 - [arrifat346afs/Veyra](https://github.com/arrifat346afs/Veyra) - A file manager for Linux, built in Rust with GPUI and gpui-kit.
 - [arrifat346afs/TuxScale](https://github.com/arrifat346afs/TuxScale) - An open-source, AI-powered video upscaler for Linux. TuxScale utilizes Real-ESRGAN models and Vulkan compute to enhance video quality locally.
 - [arrifat346afs/Descify](https://github.com/arrifat346afs/Descify) - AI Title, Keyword &amp; Description Generator 
-- [ivan-hc/AM](https://github.com/ivan-hc/AM) - AppImage Package Manager: AppImage sandboxing, local and system installation, update all AppImages, an extensible database of AppImages and portable apps, lists for AppImages and other GNU/Linux binaries, integrate AppImages by drag/drop or install unlisted AppImages, conversion of old AppImage types... and more! Manage AppImages like never before!
 
 ### 🌱 My latest projects
 
+- [arrifat346afs/AppVault](https://github.com/arrifat346afs/AppVault) - 
 - [arrifat346afs/HyprFlow-](https://github.com/arrifat346afs/HyprFlow-) - 
 - [arrifat346afs/Veyra](https://github.com/arrifat346afs/Veyra) - A file manager for Linux, built in Rust with GPUI and gpui-kit.
 - [arrifat346afs/Descify-rust](https://github.com/arrifat346afs/Descify-rust) - 
 - [arrifat346afs/scripts](https://github.com/arrifat346afs/scripts) - 
-- [arrifat346afs/prompts](https://github.com/arrifat346afs/prompts) - 
 
 ### 🔨 My recent Pull Requests
 
@@ -74,11 +74,11 @@
 
 ### ⭐ Recent Stars
 
+- [Lemxy/WinRust](https://github.com/Lemxy/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.
 - [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole) - A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns.
 - [superultrainc/superwhisper-linux-releases](https://github.com/superultrainc/superwhisper-linux-releases) - Public release downloads and update metadata for Superwhisper on Linux
 - [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [storytold/vectorcraft](https://github.com/storytold/vectorcraft) - VectorCraft: An open-source vector art tool written from scratch in pure Rust
 
 ### 📫 How to reach me
 
