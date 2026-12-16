@@ -50,8 +50,8 @@
 
 ### 👷 Check out what I'm currently working on
 
-- [arrifat346afs/HyprFlow-](https://github.com/arrifat346afs/HyprFlow-) - 
 - [arrifat346afs/AppVault](https://github.com/arrifat346afs/AppVault) - 
+- [arrifat346afs/HyprFlow-](https://github.com/arrifat346afs/HyprFlow-) - 
 - [arrifat346afs/TuxScale](https://github.com/arrifat346afs/TuxScale) - An open-source, AI-powered video upscaler for Linux. TuxScale utilizes Real-ESRGAN models and Vulkan compute to enhance video quality locally.
 - [arrifat346afs/Veyra](https://github.com/arrifat346afs/Veyra) - A file manager for Linux, built in Rust with GPUI and gpui-kit.
 - [arrifat346afs/Descify](https://github.com/arrifat346afs/Descify) - AI Title, Keyword &amp; Description Generator 
