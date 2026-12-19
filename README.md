@@ -51,14 +51,14 @@
 ### 👷 Check out what I'm currently working on
 
 - [arrifat346afs/HyprFlow-](https://github.com/arrifat346afs/HyprFlow-) - 
-- [arrifat346afs/AppVault](https://github.com/arrifat346afs/AppVault) - 
+- [arrifat346afs/AppVault](https://github.com/arrifat346afs/AppVault) - A native Linux AppImage manager written in Rust 
 - [arrifat346afs/TuxScale](https://github.com/arrifat346afs/TuxScale) - An open-source, AI-powered video upscaler for Linux. TuxScale utilizes Real-ESRGAN models and Vulkan compute to enhance video quality locally.
 - [arrifat346afs/Veyra](https://github.com/arrifat346afs/Veyra) - A file manager for Linux, built in Rust with GPUI and gpui-kit.
 - [arrifat346afs/Descify](https://github.com/arrifat346afs/Descify) - AI Title, Keyword &amp; Description Generator 
 
 ### 🌱 My latest projects
 
-- [arrifat346afs/AppVault](https://github.com/arrifat346afs/AppVault) - 
+- [arrifat346afs/AppVault](https://github.com/arrifat346afs/AppVault) - A native Linux AppImage manager written in Rust 
 - [arrifat346afs/HyprFlow-](https://github.com/arrifat346afs/HyprFlow-) - 
 - [arrifat346afs/Veyra](https://github.com/arrifat346afs/Veyra) - A file manager for Linux, built in Rust with GPUI and gpui-kit.
 - [arrifat346afs/Descify-rust](https://github.com/arrifat346afs/Descify-rust) - 
@@ -66,11 +66,11 @@
 
 ### 🔨 My recent Pull Requests
 
+- [Update README screenshot to AppVault image](https://github.com/arrifat346afs/HyprFlow-/pull/1) on [arrifat346afs/HyprFlow-](https://github.com/arrifat346afs/HyprFlow-)
 - [Add  Descify application](https://github.com/ivan-hc/AM/pull/3048) on [ivan-hc/AM](https://github.com/ivan-hc/AM)
 - [feat: implement batch rename functionality with UI and logic](https://github.com/arrifat346afs/Veyra/pull/1) on [arrifat346afs/Veyra](https://github.com/arrifat346afs/Veyra)
 - [rust gpui migration](https://github.com/arrifat346afs/TuxScale/pull/6) on [arrifat346afs/TuxScale](https://github.com/arrifat346afs/TuxScale)
 - [Add Descify link to data directory](https://github.com/AppImage/appimage.github.io/pull/10615) on [AppImage/appimage.github.io](https://github.com/AppImage/appimage.github.io)
-- [fix(preview): robust video preview pipeline, hardened media server, H.264 proxy, and frame comparison](https://github.com/arrifat346afs/TuxScale/pull/5) on [arrifat346afs/TuxScale](https://github.com/arrifat346afs/TuxScale)
 
 ### ⭐ Recent Stars
 
