@@ -51,9 +51,9 @@
 ### 👷 Check out what I'm currently working on
 
 - [arrifat346afs/HyprFlow-](https://github.com/arrifat346afs/HyprFlow-) - A desktop settings app for Hyprland, built with Rust and GPUI
+- [arrifat346afs/Veyra](https://github.com/arrifat346afs/Veyra) - A file manager for Linux, built in Rust with GPUI and gpui-kit.
 - [arrifat346afs/AppVault](https://github.com/arrifat346afs/AppVault) - A native Linux AppImage manager written in Rust 
 - [arrifat346afs/TuxScale](https://github.com/arrifat346afs/TuxScale) - An open-source, AI-powered video upscaler for Linux. TuxScale utilizes Real-ESRGAN models and Vulkan compute to enhance video quality locally.
-- [arrifat346afs/Veyra](https://github.com/arrifat346afs/Veyra) - A file manager for Linux, built in Rust with GPUI and gpui-kit.
 - [arrifat346afs/Descify](https://github.com/arrifat346afs/Descify) - AI Title, Keyword &amp; Description Generator 
 
 ### 🌱 My latest projects
@@ -74,7 +74,7 @@
 
 ### ⭐ Recent Stars
 
-- [Lemxy/WinRust](https://github.com/Lemxy/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.
+- [The-Rustceeans/WinRust](https://github.com/The-Rustceeans/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.
 - [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole) - A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns.
 - [superultrainc/superwhisper-linux-releases](https://github.com/superultrainc/superwhisper-linux-releases) - Public release downloads and update metadata for Superwhisper on Linux
 - [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
