@@ -50,8 +50,8 @@
 
 ### 👷 Check out what I'm currently working on
 
-- [arrifat346afs/HyprFlow-](https://github.com/arrifat346afs/HyprFlow-) - A desktop settings app for Hyprland, built with Rust and GPUI
 - [arrifat346afs/Veyra](https://github.com/arrifat346afs/Veyra) - A file manager for Linux, built in Rust with GPUI and gpui-kit.
+- [arrifat346afs/HyprFlow-](https://github.com/arrifat346afs/HyprFlow-) - A desktop settings app for Hyprland, built with Rust and GPUI
 - [arrifat346afs/AppVault](https://github.com/arrifat346afs/AppVault) - A native Linux AppImage manager written in Rust 
 - [arrifat346afs/TuxScale](https://github.com/arrifat346afs/TuxScale) - An open-source, AI-powered video upscaler for Linux. TuxScale utilizes Real-ESRGAN models and Vulkan compute to enhance video quality locally.
 - [arrifat346afs/Descify](https://github.com/arrifat346afs/Descify) - AI Title, Keyword &amp; Description Generator 
@@ -66,15 +66,15 @@
 
 ### 🔨 My recent Pull Requests
 
+- [perf: reduce idle memory by deferring unused OpenGL drivers](https://github.com/arrifat346afs/Veyra/pull/2) on [arrifat346afs/Veyra](https://github.com/arrifat346afs/Veyra)
 - [Remove AppVault section and associated image from README](https://github.com/arrifat346afs/HyprFlow-/pull/2) on [arrifat346afs/HyprFlow-](https://github.com/arrifat346afs/HyprFlow-)
 - [Update README screenshot to AppVault image](https://github.com/arrifat346afs/HyprFlow-/pull/1) on [arrifat346afs/HyprFlow-](https://github.com/arrifat346afs/HyprFlow-)
 - [Add  Descify application](https://github.com/ivan-hc/AM/pull/3048) on [ivan-hc/AM](https://github.com/ivan-hc/AM)
 - [feat: implement batch rename functionality with UI and logic](https://github.com/arrifat346afs/Veyra/pull/1) on [arrifat346afs/Veyra](https://github.com/arrifat346afs/Veyra)
-- [rust gpui migration](https://github.com/arrifat346afs/TuxScale/pull/6) on [arrifat346afs/TuxScale](https://github.com/arrifat346afs/TuxScale)
 
 ### ⭐ Recent Stars
 
-- [The-Rustceeans/WinRust](https://github.com/The-Rustceeans/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.
+- [HuhDept/WinRust](https://github.com/HuhDept/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.
 - [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole) - A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns.
 - [superultrainc/superwhisper-linux-releases](https://github.com/superultrainc/superwhisper-linux-releases) - Public release downloads and update metadata for Superwhisper on Linux
 - [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
