@@ -1,31 +1,33 @@
 <div align="center">
 
-# 👋 Hi, I'm Abdur Rahman Rifat
+# Ar Rifat
 
-**Frontend Developer** — Building AI-powered desktop & web applications with React, Next.js, Electron & Tauri
+**Frontend Engineer · Open-source builder**
 
-[![Followers](https://www.shieldcn.dev/github/followers/arrifat346afs.svg?variant=secondary\&size=sm)](https://github.com/arrifat346afs?tab=followers)
-[![Stars](https://www.shieldcn.dev/github/user-stars/arrifat346afs.svg?variant=secondary\&size=sm)](https://github.com/arrifat346afs?tab=repositories)
+I build thoughtful web experiences and practical Linux desktop tools with React, TypeScript, and Rust.
+
+📍 Sylhet, Bangladesh · Open to remote work
+
+<a href="https://www.arrifat.dev/" title="Portfolio">🌐</a> · <a href="https://www.arrifat.dev/projects" title="Projects">🗂️</a> · <a href="https://github.com/arrifat346afs" title="GitHub">🐙</a> · <a href="https://www.linkedin.com/in/abdur-rahman-rifat-429797272/" title="LinkedIn">💼</a> · <a href="https://www.arrifat.dev/resume" title="Résumé">📄</a> · <a href="https://www.arrifat.dev/contact" title="Contact">✉️</a>
+
+[![Followers](https://www.shieldcn.dev/github/followers/arrifat346afs.svg?variant=secondary\&size=sm)](https://github.com/arrifat346afs?tab=followers) [![Stars](https://www.shieldcn.dev/github/user-stars/arrifat346afs.svg?variant=secondary\&size=sm)](https://github.com/arrifat346afs?tab=repositories)
 
 </div>
 
-### 🌐 Socials
-
-<p align="left">
-<a href="https://github.com/arrifat346afs" target="_blank" rel="noreferrer">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" />
-</picture>
-</a>
-</p>
-
 ### 🎯 Featured Projects
 
-- [Descify](https://github.com/arrifat346afs/Descify) - AI Title, Keyword & Description Generator
-- [TuxScale](https://github.com/arrifat346afs/TuxScale) - Open-source, AI-powered video upscaler for Linux
-- [mediaPlayer](https://github.com/arrifat346afs/mediaPlayer) - Feature-rich media player widget for Dank Material Shell with MPRIS support, volume control & animated album art
+1. **[Descify](https://www.arrifat.dev/projects/descify)** — Draft titles and keywords for image folders in batches, then edit every result before export. [Case study](https://www.arrifat.dev/projects/descify) · [Source](https://github.com/arrifat346afs/Descify) · [Release](https://github.com/arrifat346afs/Descify/releases/latest)  
+   `React` `TypeScript` `Tauri` `Rust`
+2. **[Ordina](https://www.arrifat.dev/projects/ordina)** — Keep tasks, notes, events, and bookmarks together in a local-first desktop workspace. [Case study](https://www.arrifat.dev/projects/ordina) · [Source](https://github.com/arrifat346afs/Ordina)  
+   `React` `TypeScript` `Tauri` `Rust` `Zustand`
+3. **[TuxScale](https://www.arrifat.dev/projects/tuxscale)** — An open-source Linux video upscaler built around a video pipeline and frame-based processing. [Case study](https://www.arrifat.dev/projects/tuxscale) · [Source](https://github.com/arrifat346afs/TuxScale) · [Release](https://github.com/arrifat346afs/TuxScale/releases/latest)  
+   `Rust` `GPUI` `FFmpeg` `Vulkan`
+4. **[Veyra](https://www.arrifat.dev/projects/veyra)** — A customizable Linux file manager shaped around a personal workflow. [Case study](https://www.arrifat.dev/projects/veyra) · [Source](https://github.com/arrifat346afs/Veyra) · [Release](https://github.com/arrifat346afs/Veyra/releases/latest)  
+   `Rust` `GPUI` `gpui-kit`
+5. **[AppVault](https://www.arrifat.dev/projects/appvault)** — Find, launch, and manage AppImages from one place, with update rollback support. [Case study](https://www.arrifat.dev/projects/appvault) · [Source](https://github.com/arrifat346afs/AppVault) · [Release](https://github.com/arrifat346afs/AppVault/releases/latest)  
+   `Rust` `egui` `eframe` `Tokio`
+6. **[Descify Website](https://www.arrifat.dev/projects/descify-web)** — A responsive Next.js site that previews Descify and connects downloads to GitHub releases. [Case study](https://www.arrifat.dev/projects/descify-web) · [Source](https://github.com/arrifat346afs/Descify-wab)  
+   `Next.js` `TypeScript` `shadcn/ui` `Motion`
 
 ### 🛠️ Tech Stack
 
