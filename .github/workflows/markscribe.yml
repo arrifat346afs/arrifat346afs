@@ -21,9 +21,40 @@ jobs:
           template: 'README.gtpl'
           writeTo: 'README.md'
 
-      - name: Commit README
+      - name: Generate GitHub metrics
+        timeout-minutes: 6
+        env:
+          INPUT_TOKEN: ${{ secrets.GH_PAT }}
+          INPUT_USER: ${{ github.repository_owner }}
+        run: |
+          # Traffic needs extra repository access; the calendar only needs public data.
+          if GH_TOKEN="$INPUT_TOKEN" timeout 15s gh api --silent "repos/$GITHUB_REPOSITORY/traffic/views"; then
+            export INPUT_PLUGIN_TRAFFIC=yes
+          fi
+
+          # Pull separately so image transfer does not consume the rendering timeout.
+          image=ghcr.io/lowlighter/metrics@sha256:b8013996b12be3ea049fad2e18db6b31083575a197e43ed63a690a094b9164fb
+          docker pull "$image"
+          mkdir "$RUNNER_TEMP/metrics"
+          container="profile-metrics-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          trap 'docker rm --force "$container" >/dev/null 2>&1 || true' EXIT
+          timeout --kill-after=15s 3m docker run --name "$container" --pull=never --rm --init --volume "$RUNNER_TEMP/metrics:/renders" \
+            --env INPUT_TOKEN --env INPUT_USER \
+            --env INPUT_OUTPUT_ACTION=none --env INPUT_FILENAME=github-metrics.svg \
+            --env INPUT_TEMPLATE=classic --env INPUT_BASE=header,activity,community,repositories,metadata \
+            --env INPUT_CONFIG_TIMEZONE=Asia/Dhaka --env INPUT_REPOSITORIES_BATCH=25 \
+            --env INPUT_PLUGIN_GISTS=yes --env INPUT_PLUGIN_TRAFFIC \
+            --env INPUT_PLUGIN_ISOCALENDAR=yes --env INPUT_PLUGIN_ISOCALENDAR_DURATION=full-year \
+            --env INPUT_PLUGINS_ERRORS_FATAL=yes --env INPUT_DEBUG=yes \
+            --env INPUT_RETRIES=2 --env INPUT_RETRIES_DELAY=5 --env INPUT_NOTICE_RELEASES=no \
+            "$image"
+          test -s "$RUNNER_TEMP/metrics/github-metrics.svg"
+          cp "$RUNNER_TEMP/metrics/github-metrics.svg" github-metrics.svg
+
+      - name: Commit README and metrics
         uses: stefanzweifel/git-auto-commit-action@v5
         env:
           GITHUB_TOKEN: ${{ github.token }}
         with:
-          commit_message: 'markscribe: update README.md'
+          commit_message: 'markscribe: update README and GitHub metrics'
+          file_pattern: 'README.md github-metrics.svg'

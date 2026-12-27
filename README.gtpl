@@ -14,20 +14,52 @@ I build thoughtful web experiences and practical Linux desktop tools with React,
 
 </div>
 
-### 🎯 Featured Projects
+## Featured Projects
 
-1. **[Descify](https://www.arrifat.dev/projects/descify)** — Draft titles and keywords for image folders in batches, then edit every result before export. [Case study](https://www.arrifat.dev/projects/descify) · [Source](https://github.com/arrifat346afs/Descify) · [Release](https://github.com/arrifat346afs/Descify/releases/latest)  
-   `React` `TypeScript` `Tauri` `Rust`
-2. **[Ordina](https://www.arrifat.dev/projects/ordina)** — Keep tasks, notes, events, and bookmarks together in a local-first desktop workspace. [Case study](https://www.arrifat.dev/projects/ordina) · [Source](https://github.com/arrifat346afs/Ordina)  
-   `React` `TypeScript` `Tauri` `Rust` `Zustand`
-3. **[TuxScale](https://www.arrifat.dev/projects/tuxscale)** — An open-source Linux video upscaler built around a video pipeline and frame-based processing. [Case study](https://www.arrifat.dev/projects/tuxscale) · [Source](https://github.com/arrifat346afs/TuxScale) · [Release](https://github.com/arrifat346afs/TuxScale/releases/latest)  
-   `Rust` `GPUI` `FFmpeg` `Vulkan`
-4. **[Veyra](https://www.arrifat.dev/projects/veyra)** — A customizable Linux file manager shaped around a personal workflow. [Case study](https://www.arrifat.dev/projects/veyra) · [Source](https://github.com/arrifat346afs/Veyra) · [Release](https://github.com/arrifat346afs/Veyra/releases/latest)  
-   `Rust` `GPUI` `gpui-kit`
-5. **[AppVault](https://www.arrifat.dev/projects/appvault)** — Find, launch, and manage AppImages from one place, with update rollback support. [Case study](https://www.arrifat.dev/projects/appvault) · [Source](https://github.com/arrifat346afs/AppVault) · [Release](https://github.com/arrifat346afs/AppVault/releases/latest)  
-   `Rust` `egui` `eframe` `Tokio`
-6. **[Descify Website](https://www.arrifat.dev/projects/descify-web)** — A responsive Next.js site that previews Descify and connects downloads to GitHub releases. [Case study](https://www.arrifat.dev/projects/descify-web) · [Source](https://github.com/arrifat346afs/Descify-wab)  
-   `Next.js` `TypeScript` `shadcn/ui` `Motion`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.arrifat.dev/projects/descify">Descify</a></strong><br>
+      Batch-draft image titles and keywords, then edit each result before export.<br>
+      <a href="https://www.arrifat.dev/projects/descify">Case study</a> · <a href="https://github.com/arrifat346afs/Descify">Source</a> · <a href="https://github.com/arrifat346afs/Descify/releases/latest">Release</a><br>
+      <code>React</code> <code>TypeScript</code> <code>Tauri</code> <code>Rust</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.arrifat.dev/projects/ordina">Ordina</a></strong><br>
+      Keep tasks, notes, events, and bookmarks together in a local-first desktop workspace.<br>
+      <a href="https://www.arrifat.dev/projects/ordina">Case study</a> · <a href="https://github.com/arrifat346afs/Ordina">Source</a><br>
+      <code>React</code> <code>TypeScript</code> <code>Tauri</code> <code>Rust</code> <code>Zustand</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.arrifat.dev/projects/tuxscale">TuxScale</a></strong><br>
+      An open-source Linux video upscaler built around a video pipeline and frame-based processing.<br>
+      <a href="https://www.arrifat.dev/projects/tuxscale">Case study</a> · <a href="https://github.com/arrifat346afs/TuxScale">Source</a> · <a href="https://github.com/arrifat346afs/TuxScale/releases/latest">Release</a><br>
+      <code>Rust</code> <code>GPUI</code> <code>FFmpeg</code> <code>Vulkan</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.arrifat.dev/projects/veyra">Veyra</a></strong><br>
+      A customizable Linux file manager shaped around a personal workflow.<br>
+      <a href="https://www.arrifat.dev/projects/veyra">Case study</a> · <a href="https://github.com/arrifat346afs/Veyra">Source</a> · <a href="https://github.com/arrifat346afs/Veyra/releases/latest">Release</a><br>
+      <code>Rust</code> <code>GPUI</code> <code>gpui-kit</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.arrifat.dev/projects/appvault">AppVault</a></strong><br>
+      Find, launch, and manage AppImages from one place, with update rollback support.<br>
+      <a href="https://www.arrifat.dev/projects/appvault">Case study</a> · <a href="https://github.com/arrifat346afs/AppVault">Source</a> · <a href="https://github.com/arrifat346afs/AppVault/releases/latest">Release</a><br>
+      <code>Rust</code> <code>egui</code> <code>eframe</code> <code>Tokio</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.arrifat.dev/projects/descify-web">Descify Website</a></strong><br>
+      A responsive Next.js site that previews Descify and links directly to GitHub releases.<br>
+      <a href="https://www.arrifat.dev/projects/descify-web">Case study</a> · <a href="https://github.com/arrifat346afs/Descify-wab">Source</a><br>
+      <code>Next.js</code> <code>TypeScript</code> <code>shadcn/ui</code> <code>Motion</code>
+    </td>
+  </tr>
+</table>
 
 ### 🛠️ Tech Stack
 
@@ -46,29 +78,51 @@ I build thoughtful web experiences and practical Linux desktop tools with React,
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
-### 📚 Currently Learning
+**Learning:** Rust through Linux desktop projects.
 
-- 🦀 **Rust** — building a desktop app with it
+## Open Source Activity
 
-### 👷 Check out what I'm currently working on
-{{ range recentContributions 5 }}
-- [{{ .Repo.Name }}]({{ .Repo.URL }}) - {{ .Repo.Description }}
-{{- end }}
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Active Projects</strong>
+      <ul>
+      {{- range recentContributions 5 }}
+        <li><a href="{{ .Repo.URL | html }}">{{ .Repo.Name | html }}</a>{{ with .Repo.Description }} — {{ . | html }}{{ end }}</li>
+      {{- else }}
+        <li>No recent public contributions.</li>
+      {{- end }}
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Recent Pull Requests</strong>
+      <ul>
+      {{- range recentPullRequests 5 }}
+        <li><a href="{{ .URL | html }}">{{ .Title | html }}</a> on <a href="{{ .Repo.URL | html }}">{{ .Repo.Name | html }}</a></li>
+      {{- else }}
+        <li>No recent public pull requests.</li>
+      {{- end }}
+      </ul>
+    </td>
+  </tr>
+</table>
 
-### 🌱 My latest projects
-{{ range recentRepos 5 }}
-- [{{ .Name }}]({{ .URL }}) - {{ .Description }}
-{{- end }}
+<details>
+  <summary><strong>Recent Stars</strong></summary>
+  <ul>
+  {{- range recentStars 5 }}
+    <li><a href="{{ .Repo.URL | html }}">{{ .Repo.Name | html }}</a></li>
+  {{- else }}
+    <li>No recent stars.</li>
+  {{- end }}
+  </ul>
+</details>
 
-### 🔨 My recent Pull Requests
-{{ range recentPullRequests 5 }}
-- [{{ .Title }}]({{ .URL }}) on [{{ .Repo.Name }}]({{ .Repo.URL }})
-{{- end }}
+## GitHub Metrics
 
-### ⭐ Recent Stars
-{{ range recentStars 5 }}
-- [{{ .Repo.Name }}]({{ .Repo.URL }}) - {{ .Repo.Description }}
-{{- end }}
+<p align="center">
+  <img src="./github-metrics.svg" alt="Ar Rifat’s GitHub activity, repositories, gists, commit streaks and full-year contribution calendar" />
+</p>
 
 ### 📫 How to reach me
 
