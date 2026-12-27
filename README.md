@@ -52,15 +52,15 @@ I build thoughtful web experiences and practical Linux desktop tools with React,
 
 ### 👷 Check out what I'm currently working on
 
-- [arrifat346afs/Ordina](https://github.com/arrifat346afs/Ordina) - 
+- [arrifat346afs/portfolio](https://github.com/arrifat346afs/portfolio) - Abdur Rahman Rifat’s frontend engineering portfolio, built with React, TypeScript and TanStack Start.
+- [arrifat346afs/Ordina](https://github.com/arrifat346afs/Ordina) - A local-first desktop workspace for tasks, notes, events, and bookmarks.
 - [arrifat346afs/Veyra](https://github.com/arrifat346afs/Veyra) - A file manager for Linux, built in Rust with GPUI and gpui-kit.
 - [arrifat346afs/AppVault](https://github.com/arrifat346afs/AppVault) - A native Linux AppImage manager written in Rust 
-- [arrifat346afs/portfolio](https://github.com/arrifat346afs/portfolio) - Abdur Rahman Rifat’s frontend engineering portfolio, built with React, TypeScript and TanStack Start.
 - [arrifat346afs/Descify](https://github.com/arrifat346afs/Descify) - AI Title, Keyword &amp; Description Generator 
 
 ### 🌱 My latest projects
 
-- [arrifat346afs/Ordina](https://github.com/arrifat346afs/Ordina) - 
+- [arrifat346afs/Ordina](https://github.com/arrifat346afs/Ordina) - A local-first desktop workspace for tasks, notes, events, and bookmarks.
 - [arrifat346afs/portfolio](https://github.com/arrifat346afs/portfolio) - Abdur Rahman Rifat’s frontend engineering portfolio, built with React, TypeScript and TanStack Start.
 - [arrifat346afs/AppVault](https://github.com/arrifat346afs/AppVault) - A native Linux AppImage manager written in Rust 
 - [arrifat346afs/HyprFlow-](https://github.com/arrifat346afs/HyprFlow-) - A desktop settings app for Hyprland, built with Rust and GPUI
@@ -84,4 +84,4 @@ I build thoughtful web experiences and practical Linux desktop tools with React,
 
 ### 📫 How to reach me
 
- <https://www.arrifat.dev/contact>
+- GitHub: <https://github.com/arrifat346afs>
