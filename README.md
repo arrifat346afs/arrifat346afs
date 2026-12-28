@@ -1,6 +1,6 @@
 <div align="center">
 
-# Abdur Rahman Rifat 
+# Ar Rifat
 
 **Frontend Engineer · Open-source builder**
 
