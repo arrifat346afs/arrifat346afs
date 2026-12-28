@@ -1,6 +1,6 @@
 <div align="center">
 
-# Ar Rifat
+# Abdur Rahman Rifat 
 
 **Frontend Engineer · Open-source builder**
 
@@ -19,43 +19,43 @@ I build thoughtful web experiences and practical Linux desktop tools with React,
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://www.arrifat.dev/projects/descify">Descify</a></strong><br>
+      <strong><a href="https://github.com/arrifat346afs/Descify">Descify</a></strong><br>
       Batch-draft image titles and keywords, then edit each result before export.<br>
-      <a href="https://www.arrifat.dev/projects/descify">Case study</a> · <a href="https://github.com/arrifat346afs/Descify">Source</a> · <a href="https://github.com/arrifat346afs/Descify/releases/latest">Release</a><br>
+      <a href="https://github.com/arrifat346afs/Descify">Source</a> · <a href="https://github.com/arrifat346afs/Descify/releases/latest">Release</a><br>
       <code>React</code> <code>TypeScript</code> <code>Tauri</code> <code>Rust</code>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://www.arrifat.dev/projects/ordina">Ordina</a></strong><br>
+      <strong><a href="https://github.com/arrifat346afs/Ordina">Ordina</a></strong><br>
       Keep tasks, notes, events, and bookmarks together in a local-first desktop workspace.<br>
-      <a href="https://www.arrifat.dev/projects/ordina">Case study</a> · <a href="https://github.com/arrifat346afs/Ordina">Source</a><br>
+      <a href="https://github.com/arrifat346afs/Ordina">Source</a><br>
       <code>React</code> <code>TypeScript</code> <code>Tauri</code> <code>Rust</code> <code>Zustand</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://www.arrifat.dev/projects/tuxscale">TuxScale</a></strong><br>
+      <strong><a href="https://github.com/arrifat346afs/TuxScale">TuxScale</a></strong><br>
       An open-source Linux video upscaler built around a video pipeline and frame-based processing.<br>
-      <a href="https://www.arrifat.dev/projects/tuxscale">Case study</a> · <a href="https://github.com/arrifat346afs/TuxScale">Source</a> · <a href="https://github.com/arrifat346afs/TuxScale/releases/latest">Release</a><br>
+      <a href="https://github.com/arrifat346afs/TuxScale">Source</a> · <a href="https://github.com/arrifat346afs/TuxScale/releases/latest">Release</a><br>
       <code>Rust</code> <code>GPUI</code> <code>FFmpeg</code> <code>Vulkan</code>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://www.arrifat.dev/projects/veyra">Veyra</a></strong><br>
+      <strong><a href="https://github.com/arrifat346afs/Veyra">Veyra</a></strong><br>
       A customizable Linux file manager shaped around a personal workflow.<br>
-      <a href="https://www.arrifat.dev/projects/veyra">Case study</a> · <a href="https://github.com/arrifat346afs/Veyra">Source</a> · <a href="https://github.com/arrifat346afs/Veyra/releases/latest">Release</a><br>
+      <a href="https://github.com/arrifat346afs/Veyra">Source</a> · <a href="https://github.com/arrifat346afs/Veyra/releases/latest">Release</a><br>
       <code>Rust</code> <code>GPUI</code> <code>gpui-kit</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://www.arrifat.dev/projects/appvault">AppVault</a></strong><br>
+      <strong><a href="https://github.com/arrifat346afs/AppVault">AppVault</a></strong><br>
       Find, launch, and manage AppImages from one place, with update rollback support.<br>
-      <a href="https://www.arrifat.dev/projects/appvault">Case study</a> · <a href="https://github.com/arrifat346afs/AppVault">Source</a> · <a href="https://github.com/arrifat346afs/AppVault/releases/latest">Release</a><br>
+      <a href="https://github.com/arrifat346afs/AppVault">Source</a> · <a href="https://github.com/arrifat346afs/AppVault/releases/latest">Release</a><br>
       <code>Rust</code> <code>egui</code> <code>eframe</code> <code>Tokio</code>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://www.arrifat.dev/projects/descify-web">Descify Website</a></strong><br>
+      <strong><a href="https://github.com/arrifat346afs/Descify-wab">Descify Website</a></strong><br>
       A responsive Next.js site that previews Descify and links directly to GitHub releases.<br>
-      <a href="https://www.arrifat.dev/projects/descify-web">Case study</a> · <a href="https://github.com/arrifat346afs/Descify-wab">Source</a><br>
+      <a href="https://github.com/arrifat346afs/Descify-wab">Source</a><br>
       <code>Next.js</code> <code>TypeScript</code> <code>shadcn/ui</code> <code>Motion</code>
     </td>
   </tr>
