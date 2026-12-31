@@ -87,10 +87,10 @@ I build thoughtful web experiences and practical Linux desktop tools with React,
     <td width="50%" valign="top">
       <strong>Active Projects</strong>
       <ul>
+        <li><a href="https://github.com/arrifat346afs/Veyra">arrifat346afs/Veyra</a> — A file manager for Linux, built in Rust with GPUI and gpui-kit.</li>
         <li><a href="https://github.com/arrifat346afs/portfolio">arrifat346afs/portfolio</a> — Abdur Rahman Rifat’s frontend engineering portfolio, built with React, TypeScript and TanStack Start.</li>
         <li><a href="https://github.com/arrifat346afs/Ordina">arrifat346afs/Ordina</a> — A local-first desktop workspace for tasks, notes, events, and bookmarks.</li>
         <li><a href="https://github.com/arrifat346afs/Descify">arrifat346afs/Descify</a> — AI Title, Keyword &amp; Description Generator </li>
-        <li><a href="https://github.com/arrifat346afs/Veyra">arrifat346afs/Veyra</a> — A file manager for Linux, built in Rust with GPUI and gpui-kit.</li>
         <li><a href="https://github.com/arrifat346afs/AppVault">arrifat346afs/AppVault</a> — A native Linux AppImage manager written in Rust </li>
       </ul>
     </td>
