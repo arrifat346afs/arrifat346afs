@@ -88,10 +88,10 @@ I build thoughtful web experiences and practical Linux desktop tools with React,
       <strong>Active Projects</strong>
       <ul>
         <li><a href="https://github.com/arrifat346afs/AppVault">arrifat346afs/AppVault</a> — A native Linux AppImage manager written in Rust </li>
+        <li><a href="https://github.com/arrifat346afs/TuxScale">arrifat346afs/TuxScale</a> — An open-source, AI-powered video upscaler for Linux. TuxScale utilizes Real-ESRGAN models and Vulkan compute to enhance video quality locally.</li>
         <li><a href="https://github.com/arrifat346afs/Veyra">arrifat346afs/Veyra</a> — A file manager for Linux, built in Rust with GPUI and gpui-kit.</li>
         <li><a href="https://github.com/arrifat346afs/portfolio">arrifat346afs/portfolio</a> — Abdur Rahman Rifat’s frontend engineering portfolio, built with React, TypeScript and TanStack Start.</li>
         <li><a href="https://github.com/arrifat346afs/Ordina">arrifat346afs/Ordina</a> — A local-first desktop workspace for tasks, notes, events, and bookmarks.</li>
-        <li><a href="https://github.com/arrifat346afs/Descify">arrifat346afs/Descify</a> — AI Title, Keyword &amp; Description Generator </li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -110,11 +110,11 @@ I build thoughtful web experiences and practical Linux desktop tools with React,
 <details>
   <summary><strong>Recent Stars</strong></summary>
   <ul>
+    <li><a href="https://github.com/fursonek/smooth">fursonek/smooth</a></li>
+    <li><a href="https://github.com/ByteCrister/quantipixor">ByteCrister/quantipixor</a></li>
     <li><a href="https://github.com/anomalyco/rune">anomalyco/rune</a></li>
     <li><a href="https://github.com/noctalia-dev/luciole">noctalia-dev/luciole</a></li>
     <li><a href="https://github.com/AFK-surf/xnulinux">AFK-surf/xnulinux</a></li>
-    <li><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a></li>
-    <li><a href="https://github.com/storytold/vectorcraft">storytold/vectorcraft</a></li>
   </ul>
 </details>
 
